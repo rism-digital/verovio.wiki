@@ -95,12 +95,6 @@ Where `{$version-number}` should be replaced with the version of the release, e.
 
 Merge verovio-doxygen:develop into verovio-doxygen:release
 
-## Tag LibMEI repo
-
-Tag verovio-libmei:develop with the release version
-
-Merge verovio-libmei:develop into verovio-libmei:master
-
 ## Update book
 
 Merge `develop` into `master`.
