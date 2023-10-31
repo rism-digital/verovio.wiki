@@ -64,12 +64,14 @@ git push -f
 
 ## Publish NPM
 
-npm publish in ./emscripten/npm
+Run: `npm publish` in `./emscripten/npm`
 
 ## Update CocoaPod
 
+Run:
+```
 pod trunk push Verovio.podspec
-
+```
 ## Publish PyPi builds
 
 The ARTIFACT number should be retrieved from https://github.com/rism-digital/verovio/actions/runs/id
