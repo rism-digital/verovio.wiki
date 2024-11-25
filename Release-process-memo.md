@@ -87,15 +87,15 @@ Delete previous development versions in https://test.pypi.org/manage/project/ver
 
 ## Update Homebrew Formula
 
-Run:
+Nothing to do since `verovio` is on the https://github.com/Homebrew/homebrew-core/blob/master/.github/autobump.txt list.
+
+Previously, we had to run (left just in case):
 
 ```
 brew bump-formula-pr verovio --url="https://github.com/rism-digital/verovio/archive/refs/tags/version-{$version-number}.tar.gz"
 ```
 
 Where `{$version-number}` should be replaced with the version of the release, e.g., `3.13.0`. This should open a PR on the homebrew GH page.
-
-**NB**: As of 28 Nov. 2022 this is untested. The instructions should be updated if necessary and this note removed on the next release.
 
 ## Update verovio-doxygen:release
 
