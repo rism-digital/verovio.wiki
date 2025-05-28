@@ -70,7 +70,7 @@ Run: `npm publish` in `./emscripten/npm`
 
 Run:
 ```
-pod trunk push Verovio.podspec
+pod trunk push Verovio.podspec --allow-warnings
 ```
 ## Publish PyPi builds
 
